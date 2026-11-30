@@ -1,0 +1,18 @@
+{
+    "Random Forest": {
+        "MAE": 37.23,
+        "RMSE": 89.7065
+    },
+    "Persistence Baseline": {
+        "MAE": 33.6815,
+        "RMSE": 89.6431
+    },
+    "Rolling Mean Baseline": {
+        "MAE": 35.0735,
+        "RMSE": 92.2483
+    },
+    "Zero Baseline": {
+        "MAE": 334.806,
+        "RMSE": 542.7567
+    }
+}
